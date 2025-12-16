@@ -1,0 +1,12 @@
+#include<stdio.h>
+ int main ()
+ {
+	int d,m,y,sum,lucky;
+	printf("enter your dd/mm/yy");
+	scanf("%d%d%d,&d,&m,&y");
+	sum=d+m+y;
+	lucky=sum%9;
+	printf("your lucky number in=%d",lucky);
+	return 0;
+}
+
